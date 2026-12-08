@@ -3,8 +3,8 @@ app=Flask(__name__)
 @app.route('/')
 def home():
     return "Hello, World!"
-@app.route('/validate')
+@app.route('/NEW')
 def register(): 
-    return "Validate Page"
+    return "NEW Page"
 if __name__ == '__main__':
     app.run(debug=True)  
